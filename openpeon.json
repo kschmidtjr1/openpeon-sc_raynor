@@ -1,0 +1,117 @@
+{
+  "cesp_version": "1.0",
+  "name": "sc_raynor",
+  "display_name": "StarCraft Raynor",
+  "version": "1.0.0",
+  "author": {
+    "name": "kschmidtjr1",
+    "github": "kschmidtjr1"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/RaynorHere.mp3",
+          "label": "Raynor here.",
+          "sha256": "e89d618bdf628f51efd7d2a8a76d52750f899cc73255d3158b8f667aa7041830"
+        },
+        {
+          "file": "sounds/ThisIsJimmy.mp3",
+          "label": "This is Jimmy.",
+          "sha256": "11b19c841aa5758d74e986dcaecdf5055c87c29a274fa8956434f04460aa6509"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/SoundsFun.mp3",
+          "label": "Sounds fun.",
+          "sha256": "2f80dd1dc472063ab947a8afb182a548bdeef0e7cbea5c996bcc8f9d1826672a"
+        },
+        {
+          "file": "sounds/RightOn.mp3",
+          "label": "Riiight on.",
+          "sha256": "6d3e528a80fe2bd1ca8371e316f1190f9304297724ff3611e172aba72405ea13"
+        },
+        {
+          "file": "sounds/ThisShouldBeGood.mp3",
+          "label": "This should be good.",
+          "sha256": "dd5164635ad15e63a286f0d7ccca10f58377bae80838343e22f8c5aa9ad35e8e"
+        },
+        {
+          "file": "sounds/OhYeah.mp3",
+          "label": "Oh yeeaaahh...",
+          "sha256": "bedf830912a9c0a427875a786e62ebd21b64ba462f12fd6d5ac8bd97870ff047"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/GoAheadCommander.mp3",
+          "label": "Go ahead commander.",
+          "sha256": "6a98cd7704477c64751011e87085b87febd7faafaf585f5fc773d0d9e9235ef4"
+        },
+        {
+          "file": "sounds/AnytimeYoureReady.mp3",
+          "label": "Aaany time you're ready.",
+          "sha256": "651bbea479d582c65b6a4dc38aba74872abc0ab6d8c64455bfcefb10259f6370"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/Death1.mp3",
+          "label": "Death 1",
+          "sha256": "0c2a65fce4add9fa4e6b0c9da86193ae7648657c697c1691aa4cd43a0a592cd1"
+        },
+        {
+          "file": "sounds/Death2.mp3",
+          "label": "Death 2",
+          "sha256": "dafe4b2a902877826da3d91a464d8933bf0dbb5048659eb5d2fcd07f5b21adb3"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/AnytimeYoureReady.mp3",
+          "label": "Aaany time you're ready.",
+          "sha256": "651bbea479d582c65b6a4dc38aba74872abc0ab6d8c64455bfcefb10259f6370"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/HeyQuitIt.mp3",
+          "label": "Hey! Quit it!",
+          "sha256": "ad67e526877005e10c7dd20a6597ae4e159ab329f59db41923d89a6284c62768"
+        },
+        {
+          "file": "sounds/WhatsYourProblemMan.mp3",
+          "label": "What's your problem, man?",
+          "sha256": "d94c44cbad63c506c8df44cae9fa1ab01b45950a23d8a98b8269f0c72879edb2"
+        },
+        {
+          "file": "sounds/LookCommanderDoYouMind.mp3",
+          "label": "Look, commander, do you mind?",
+          "sha256": "b60c1d625d53262c61e707872b6e0c81bab2c5b0fcaa509c89b058903b090469"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/ShouldveStayedInBed.mp3",
+          "label": "I knew I should've stayed in bed this morning.",
+          "sha256": "993cd138b69aaaaccd1a78f6b6ff3c4a0c669222a8157dd06dccc1db05142ae9"
+        }
+      ]
+    }
+  }
+}
